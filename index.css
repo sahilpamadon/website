@@ -1,0 +1,110 @@
+* {
+           
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-size: 1rem;
+    font-weight: 400;
+    
+    
+
+
+
+        /* background-color: #0A0A0F; */
+        color: #fff;
+    }
+    body {
+    overflow-x: hidden;
+ 
+}
+
+
+
+    .f_card{
+        cursor: pointer;
+    }
+    .bg-white {
+        background-color: #fff;
+        color: #0A0A0F
+        }
+
+        .bg-rich-black {
+            background-color: #0A0A0F;
+            /* width: 100vh; */
+            height: 100vh ;
+        }
+
+        .geometric-bg {
+            background: 
+                linear-gradient(135deg, #ff000015 25%, transparent 25%) -10px 0,
+                linear-gradient(225deg, #ff000015 25%, transparent 25%) -10px 0,
+                linear-gradient(315deg, #ff000015 25%, transparent 25%),
+                linear-gradient(45deg, #ff000015 25%, transparent 25%);
+            background-size: 20px 20px;
+            background-color: #0A0A0F;
+        }
+
+        .plane-path {
+            position: absolute;
+            width: 100vh;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #ff0000, transparent);
+            animation: fly 4s linear infinite;
+            opacity: 0.6;
+        }
+
+        @keyframes fly {
+            0% { transform: translateX(-100%) skewX(45deg); opacity: 0; }
+            50% { opacity: 0.6; }
+            100% { transform: translateX(100%) skewX(45deg); opacity: 0; }
+        }
+
+        .modern-card {
+            background: linear-gradient(145deg, #1a1a2580, #12121880);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 0, 0, 0.1);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+        }
+
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        /* Extra small devices (phones, less than 576px) */
+/* Extra small: phones */
+@media (max-width: 639px) {
+  .custom-xs {
+    font-size: 1rem;
+  }
+}
+
+/* Small devices */
+@media (min-width: 640px) {
+  .custom-sm {
+    font-size: 1.25rem;
+  }
+}
+
+/* Medium devices */
+@media (min-width: 768px) {
+  .custom-md {
+    font-size: 1.5rem;
+  }
+}
+
+/* Large devices */
+@media (min-width: 1024px) {
+  .custom-lg {
+    font-size: 1.75rem;
+  }
+}
+
+/* Extra Large devices */
+@media (min-width: 1280px) {
+  .custom-xl {
+    font-size: 2rem;
+  }
+}

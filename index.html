@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aviator - The Ultimate Flying Multiplier Game</title>
+
+  <!-- Tailwind & Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body class="bg-rich-black text-white font-montserrat">
+
+  <!-- Animated Background Elements -->
+  <div class="plane-path absolute top-[15%]"></div>
+  <div class="plane-path absolute top-[45%] animate-delay-[1.3s]"></div>
+  <div class="plane-path absolute top-[75%] animate-delay-[2.6s]"></div>
+
+  <!-- Main Container -->
+  <div class="relative min-h-screen geometric-bg">
+    
+    <!-- Gradient Overlay -->
+    <div class="absolute inset-0 bg-gradient-to-br from-red-900/30 to-transparent"></div>
+
+    <!-- Navigation -->
+    <nav class="relative z-10 container mx-auto px-6 py-4 flex justify-between items-center ">
+      <div class="text-2xl font-extrabold tracking-wider flex items-center">
+        <img src="https://i.ibb.co/frXkdR6/aviator-plane.webp" class="h-6 w-6 mr-2" alt="Plane Logo" />
+        <span  class="font-weight: 700 font-bold text-2xl"
+
+        >AVIATOR</span>
+      </div>
+      <button class="bg-red-600 hover:bg-red-700 px-6 py-2 rounded-full font-semibold transition-all transform hover:scale-105 hover:shadow-lg hover:shadow-red-600/30">
+        PLAY NOW
+      </button>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="relative z-10 container mx-auto px-6 pt-12 pb-32 ">
+      <div class="max-w-3xl mx-auto text-center">
+
+        <!-- Hero Heading -->
+        <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold mb-6 tracking-tight leading-tight">
+          Soar to New Heights of Winning 💸 🤑
+        </h1>
+
+        <!-- Subheading -->
+        <p class="text-base sm:text-lg md:text-xl lg:text-2xl text-gray-300 mb-8 font-light">
+          Experience the thrill of the fastest-growing multiplier game. Watch your profits take flight in real-time.
+        </p>
+
+        <!-- CTA Button -->
+        <div class="mb-4 mt-12">
+          <button onclick="redirect()" class="bg-gradient-to-r from-red-600 to-red-700 hover:from-red-500 hover:to-red-600 px-8 sm:px-10 py-4 sm:py-5 text-xl sm:text-2xl font-bold rounded-full transition-all transform hover:scale-105 shadow-lg shadow-red-600/30 animate-bounce">
+            START PLAYING NOW
+          </button>
+        </div>
+
+        <!-- Game Preview -->
+        <div class="relative w-full aspect-video rounded-2xl mb-12 overflow-hidden mt-10">
+          <div class="absolute inset-0 flex items-center justify-center bg-black bg-opacity-10">
+            <div class="w-16 sm:w-20 h-16 sm:h-20 border-4 border-red-600 border-t-transparent rounded-full animate-spin"></div>
+          </div>
+          <img src="https://i.ibb.co/hYFbY6T/i1.webp" alt="Aviator Game Preview" class="w-full h-full object-cover opacity-90" />
+        </div>
+
+        <!-- Feature Cards -->
+        <div class="grid gap-8 grid-cols-1 md:grid-cols-3 mb-12 f_card">
+          <div class="modern-card p-8 rounded-2xl transform hover:scale-105 transition-all duration-300 bg-gray-800/40">
+            <div class="text-red-500 text-4xl md:text-5xl font-bold mb-3">100x</div>
+            <div class="text-base md:text-lg font-medium text-gray-300">Potential Multiplier</div>
+          </div>
+          <div class="modern-card p-8 rounded-2xl transform hover:scale-105 transition-all duration-300 bg-gray-800/40">
+            <div class="text-red-500 text-4xl md:text-5xl font-bold mb-3">24/7</div>
+            <div class="text-base md:text-lg font-medium text-gray-300">Live Games</div>
+          </div>
+          <div class="modern-card p-8 rounded-2xl transform hover:scale-105 transition-all duration-300 bg-gray-800/40">
+            <div class="text-red-500 text-4xl md:text-5xl font-bold mb-3">1M+</div>
+            <div class="text-base md:text-lg font-medium text-gray-300">Active Players</div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Social Proof -->
+    <div class="relative z-10 glass-effect py-8">
+      <div class="container mx-auto px-6">
+        <div class="flex flex-wrap justify-center items-center gap-6 text-gray-400 text-sm sm:text-base font-medium text-center">
+          <div>★★★★★ 4.8/5 on TrustPilot</div>
+          <div>|</div>
+          <div>500K+ Monthly Players</div>
+          <div>|</div>
+          <div>Licensed & Regulated</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS Redirect Placeholder -->
+  <script>
+    function redirect() {
+      // Replace with your actual redirect URL
+      window.location.href = "    ";
+    }
+  </script>
+
+</body>
+</html>
